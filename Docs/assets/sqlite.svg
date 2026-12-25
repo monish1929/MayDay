@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 30" width="88" height="30">
-  <rect x=".5" y=".5" width="87" height="29" rx="7" fill="#12355B" stroke="#4176A1"/>
-  <g transform="translate(10 7)" stroke="#FFFDF5" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="8" cy="4" rx="6" ry="2.7"/><path d="M2 4v8c0 4 12 4 12 0V4M2 8c0 4 12 4 12 0"/></g>
-  <text x="34" y="20" fill="#FFFDF5" font-size="14" font-weight="600" font-family="Roboto,Arial,sans-serif">SQLite</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59 26" width="59" height="26">
+  <rect x=".5" y=".5" width="58" height="25" rx="6" fill="#12355B" stroke="#4176A1"/>
+  <g transform="translate(3 6.5) scale(.81)" stroke="#FFFDF5" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="8" cy="4" rx="6" ry="2.7"/><path d="M2 4v8c0 4 12 4 12 0V4M2 8c0 4 12 4 12 0"/></g>
+  <text x="18" y="17" textLength="37" lengthAdjust="spacingAndGlyphs" fill="#FFFDF5" font-size="12" font-weight="600" font-family="Roboto,Arial,sans-serif">SQLite</text>
 </svg>
