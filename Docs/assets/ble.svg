@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 26" width="46" height="26">
-  <rect x=".5" y=".5" width="45" height="25" rx="6" fill="#12355B" stroke="#4176A1"/>
-  <g transform="translate(3 6.5) scale(.81)" stroke="#FFFDF5" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4l10 8-5 3V1l5 3L3 12"/></g>
-  <text x="18" y="17" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#FFFDF5" font-size="12" font-weight="600" font-family="Roboto,Arial,sans-serif">BLE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="28" viewBox="0 0 66 28" role="img">
+  <title>BLE</title>
+  <rect x=".5" y=".5" width="65" height="27" rx="6.5" fill="#12355B" stroke="#C5E6FF" stroke-opacity=".32"/>
+  <g transform="translate(10 6)" fill="#C5E6FF"><path d="m3 4 10 8-5 3V1l5 3L3 12" stroke="#C5E6FF" stroke-width="1.6" fill="none" stroke-linejoin="round"/></g>
+  <path fill="#FFFFFF" d="M32.95 18.7V9.24H36.57Q37.59 9.24 38.27 9.57Q38.95 9.89 39.29 10.44Q39.62 10.99 39.62 11.7Q39.62 12.28 39.4 12.69Q39.18 13.1 38.81 13.35Q38.44 13.6 37.97 13.71V13.81Q38.47 13.83 38.94 14.11Q39.4 14.39 39.7 14.9Q39.99 15.41 39.99 16.12Q39.99 16.86 39.64 17.44Q39.28 18.03 38.57 18.36Q37.85 18.7 36.77 18.7ZM34.65 17.28H36.5Q37.44 17.28 37.86 16.92Q38.27 16.56 38.27 16.0Q38.27 15.57 38.06 15.23Q37.85 14.89 37.47 14.69Q37.08 14.5 36.56 14.5H34.65ZM34.65 13.27H36.35Q36.81 13.27 37.16 13.11Q37.52 12.94 37.72 12.64Q37.93 12.33 37.93 11.91Q37.93 11.36 37.54 11.01Q37.15 10.65 36.39 10.65H34.65ZM41.52 18.7V9.24H43.22V17.27H47.39V18.7ZM48.87 18.7V9.24H55.02V10.67H50.57V13.22H54.69V14.63H50.57V17.27H55.04V18.7Z"/>
 </svg>
