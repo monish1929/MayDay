@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">One signed report travels between three phones</title>
+<desc id="desc">The origin signs and queues a report. A nearby phone checks and stores it before forwarding the same message ID. A receiving phone checks it too. Volunteers see local records and their trust status.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffe2a9"/><stop offset="1" stop-color="#fff5d9"/></linearGradient>
+  <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#a5bb4b"/><stop offset="1" stop-color="#4d762b"/></linearGradient>
+  <linearGradient id="water" x2=".6" y2="1"><stop stop-color="#67d4ce"/><stop offset="1" stop-color="#118897"/></linearGradient>
+  <pattern id="paper" width="9" height="11" patternUnits="userSpaceOnUse"><path d="M0 1h2m2 6h3M2 9l1 -1" stroke="#8e4617" opacity=".09"/></pattern>
+  <g id="hut">
+    <path fill="#31552b" opacity=".4" d="M-48 0L0 9 61 1 30-9Z"/>
+    <path fill="#ffeac0" d="M-37 0v-46l22-19 23 19V0Z"/>
+    <path fill="#d69756" d="M8-46h36V0H8z"/>
+    <path fill="#813820" d="M-24 0v-31h17V0m27-28h13v16H20z"/>
+    <path fill="#e34822" d="M-15-72h42l26 31H9Z"/>
+    <path d="M-46-39l31-33 27 32h41" stroke="#942a18" stroke-width="6" fill="none"/>
+    <path d="M-4-69l22 25m-9-25 21 25M21-69l20 25" fill="none" stroke="#ff9050" stroke-width="3"/>
+  </g>
+  <g id="palm">
+    <path fill="#66391e" d="M-8 0Q13-70 1-125Q23-78 5 0Z"/>
+    <path fill="#244c24" d="M2-112Q-22-154-53-118Q-26-126 2-112Q-36-130-42-79Q-16-108 2-112Q17-144 58-115Q23-121 2-112Q49-116 44-77Q24-101 2-112"/>
+    <path fill="#637d21" d="M2-112Q-8-169 36-166Q11-148 2-112Q-33-126-18-154Q-1-141 2-112Z"/>
+  </g>
+  <g id="phone">
+    <ellipse rx="90" ry="12" cy="99" fill="#173a26" opacity=".34"/>
+    <rect x="-66" y="-104" width="132" height="208" rx="23" fill="#001b2e"/>
+    <rect x="-66" y="-110" width="132" height="208" rx="23" fill="#083952"/>
+    <rect x="-56" y="-98" width="112" height="177" rx="15" fill="#fffaf0"/>
+    <path d="M-18-94h36M-13 88h26" stroke="#083952" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g id="letter">
+    <rect x="-37" y="-25" width="74" height="50" rx="7" fill="#c8331b"/>
+    <path d="M-34-19L0 6l34-25" stroke="#fff1ca" stroke-width="5" fill="none"/>
+  </g>
+  <g id="thread">
+    <path d="M0 0Q84-100 168 0" stroke="#963219" stroke-width="10" fill="none"/>
+    <path d="M0-2Q84-102 168-2" stroke="#f94d29" stroke-width="6" fill="none"/>
+    <path d="M75-69l27 20-29 16 8-17Z" fill="#ae2114"/>
+    <circle r="10" fill="#c8331b"/>
+  </g>
+</defs>
+<path fill="#fff6df" d="M0 0H900V600H0Z"/>
+<path fill="url(#sky)" d="M0 0H900V390H0Z"/>
+<circle cx="602" cy="173" r="71" fill="#ffcc68"/>
+<path fill="#99af69" d="M0 190Q70 104 183 186Q281 72 406 187Q558 82 706 203Q821 86 900 143V390H0Z"/>
+<path fill="#477637" d="M0 222Q99 155 241 211T498 199T721 217L900 170V390H0Z"/>
+<path fill="url(#hill)" d="M0 247Q122 202 349 255T710 241L900 206V390H0Z"/>
+<path fill="url(#water)" d="M359 239C151 277 492 292 214 390H444C618 298 222 280 359 239Z"/>
+<path d="M293 346q100-40 7-70m17 91q47-19 65-41" stroke="#cdf7da" stroke-width="4" fill="none"/>
+<path d="M0 305Q121 268 272 323L177 390H0ZM462 390Q552 300 900 283V390Z" fill="#b5c53b"/>
+<path d="M0 334Q151 288 250 343M514 382Q675 312 920 311M595 393Q742 342 918 342" stroke="#719523" stroke-width="15" fill="none"/>
+<use xlink:href="#palm" transform="translate(32 287) scale(.95)"/>
+<use xlink:href="#hut" transform="translate(34 320) scale(.9)"/>
+<use xlink:href="#hut" transform="translate(273 248) scale(.54)"/>
+<use xlink:href="#palm" transform="translate(561 284) scale(.65)"/>
+<use xlink:href="#hut" transform="translate(606 305) scale(.88)"/>
+<use xlink:href="#palm" transform="translate(871 278) scale(1.12)"/>
+<use xlink:href="#hut" transform="translate(880 310)"/>
+<path fill="#fff6df" d="M0 390H900V410H0Z"/>
+<path fill="url(#paper)" d="M0 0H900V390H0Z"/>
+<g transform="translate(150 220)">
+  <use xlink:href="#phone"/><use xlink:href="#letter" y="-24"/>
+  <path d="M-39 49Q-6-12-18 38T5 35Q7 58 36 36" stroke="#074158" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(450 220)">
+  <use xlink:href="#phone"/><use xlink:href="#letter" y="-24"/>
+  <path d="M-34 32H32m-17-16 17 16-17 16" stroke="#08726c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+</g>
+<g transform="translate(750 220)">
+  <use xlink:href="#phone"/>
+  <path d="M-55-62H55" stroke="#12355b" stroke-width="32"/>
+  <path d="M-17-62H17M-12-50h24" stroke="#fff" stroke-width="4"/>
+  <path d="M-26-21h67M-26 13h67M-26 47h67" stroke="#b5ccc6" stroke-width="9"/>
+  <circle cx="-38" cy="-21" r="7" fill="#c8331b"/><circle cx="-38" cy="13" r="7" fill="#db841d"/><circle cx="-38" cy="47" r="7" fill="#18794e"/>
+</g>
+<use xlink:href="#thread" x="216" y="195"/><use xlink:href="#thread" x="516" y="195"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#002c43">
+  <g font-size="39" font-weight="700"><text x="150" y="66">Origin</text><text x="450" y="66">Relay</text><text x="750" y="66">Receiver</text></g>
+  <g font-size="31" font-weight="700"><text x="150" y="441">Sign &amp; queue</text><text x="450" y="441">Check &amp; store</text><text x="750" y="441">Check &amp; store</text></g>
+  <g font-size="29"><text x="150" y="485">Send over BLE</text><text x="450" y="485">Forward same ID</text><text x="750" y="485">Evaluate trust</text></g>
+  <path fill="#002c43" d="M0 525H900V600H0Z"/>
+  <text x="450" y="575" font-size="32" fill="#fff4d6" font-weight="700">Local SQLite records feed the volunteer queue</text>
+</g>
+</svg>
