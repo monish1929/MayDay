@@ -1,14 +1,16 @@
 [![MayDay — Offline disaster response. A red thread connects homes across a rural Indian valley.](Docs/assets/mayday.png)](Docs/assets/mayday.png)
 
+# MayDay
+
 **Two households can share a map pin and still need separate rescues.** MayDay gives each SOS its own identity, so resolving one request leaves the other active.
 
-MayDay is an Android disaster-response prototype designed for rural India. When mobile networks become unavailable, nearby phones can exchange signed messages over Bluetooth Low Energy, helping volunteers track rescue requests, assess reported hazards and coordinate supplies using locally available information.
+MayDay is an Android disaster-response prototype for rural India. When mobile networks fail, it uses Bluetooth Low Energy to relay signed messages between nearby phones. Volunteers can track separate rescue requests, review hazards and coordinate supplies.
 
 > **Prototype for controlled testing.** MayDay cannot contact emergency services. The Rescue and Report forms currently cannot save or transmit requests. Use synthetic data because relay devices can read message contents and locations.
 
 [![Flutter](Docs/assets/flutter.svg)](pubspec.yaml) [![BLE](Docs/assets/ble.svg)](lib/mesh/ble_mesh_transport.dart) [![SQLite](Docs/assets/sqlite.svg)](lib/data/database/claim_repository.dart) [![MapLibre](Docs/assets/map.svg)](lib/ui/map/offline_map_manager.dart)
 
-[Inside MayDay](#inside-mayday) · [Offline communication](#how-offline-communication-works) · [Getting started](#getting-started) · [Limitations](#prototype-limitations) · [Team](#team)
+[Getting started](#getting-started)
 
 ## Inside MayDay
 
@@ -34,7 +36,7 @@ Check stock in person. Low-stock feedback stays on the reporting phone.
 
 A volunteer pledges food through Contribute. A nearby phone can pick up the pledge and pass it to another volunteer beyond the first phone’s Bluetooth range.
 
-[![A phone signs and queues a pledge. A relay checks and stores it before forwarding the same message ID. The receiver checks the message and updates the local volunteer view.](Docs/assets/relay.svg)](Docs/assets/relay.svg)
+<p align="center"><a href="Docs/assets/relay.svg"><img src="Docs/assets/relay.svg" width="95%" alt="A phone signs and queues a pledge. A relay checks and stores it before forwarding the same message ID. The receiver checks the message and updates the local volunteer view."></a></p>
 
 1. **Identify the record.** Supply and hazard reports use the record type and a geographic grid cell to generate an ID. An SOS instead pairs the device ID with a sequence number, so two requests from one phone stay distinct.
 2. **Sign and queue.** MayDay encodes the record in CBOR, signs the message with Ed25519 and queues it for Bluetooth Low Energy (BLE) transmission. A queued pledge is waiting to be sent. Sending it does not guarantee receipt.
@@ -77,6 +79,6 @@ The test raises two requests on the same street through the SOS service. It mark
 - **Privacy and access.** A signature verifies the signed data against a device key. It does not identify the person holding the phone. Relay phones can read the contents and locations. Selecting Volunteer requires no credential check, and the signing seed is stored in plaintext in local preferences.
 - **Location.** MapLibre uses placeholder tiles. A failed location lookup can substitute fixed coordinates in Bengaluru.
 
-## Team
+## Contributors
 
-[Rohit7606](https://github.com/Rohit7606) · [Amrithaa-M](https://github.com/Amrithaa-M) · [monish1929](https://github.com/monish1929)
+[Rohit A](https://github.com/Rohit7606) · [Amrithaa](https://github.com/Amrithaa-M) · [Monish](https://github.com/monish1929)
